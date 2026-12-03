@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing Plans</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <h1>Find your perfect plan</h1>
+      <p>
+        Pick the plan that fits your work. Start free and upgrade anytime,<br />no
+        hidden charges.
+      </p>
+
+      <!-- Monthly / Yearly toggle -->
+      <div class="billing">
+        <span id="monthly-label" class="billing-label selected">Monthly</span>
+        <button
+          id="billing-toggle"
+          class="switch"
+          aria-label="Switch between monthly and yearly billing"
+        >
+          <span class="knob"></span>
+        </button>
+        <span id="yearly-label" class="billing-label">Yearly</span>
+        <span class="save-tag">Save 20%</span>
+      </div>
+
+      <!-- Filter buttons -->
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="basic">Basic</button>
+        <button class="filter-btn" data-filter="premium">Premium</button>
+      </div>
+    </header>
+
+    <!-- Cards: data-category is used by the filter buttons,
+         data-monthly / data-yearly are used by the billing toggle -->
+    <main class="cards">
+      <div class="card" data-category="basic">
+        <div class="icon">🌱</div>
+        <h2>Free</h2>
+        <p class="description">
+          Perfect for trying out the platform with the basic features.
+        </p>
+
+        <div class="price-row">
+          <span class="currency">$</span>
+          <span class="price" data-monthly="0" data-yearly="0">0</span>
+          <span class="period">/month</span>
+        </div>
+        <p
+          class="billing-note"
+          data-monthly="Free forever"
+          data-yearly="Free forever"
+        >
+          Free forever
+        </p>
+
+        <ul class="features">
+          <li>1 project</li>
+          <li>1 GB storage</li>
+          <li>Basic templates</li>
+          <li>Community support</li>
+          <li class="no">Analytics</li>
+          <li class="no">Custom domain</li>
+          <li class="no">Priority support</li>
+        </ul>
+
+        <button class="card-btn">Get started</button>
+      </div>
+
+      <div class="card" data-category="basic">
+        <div class="icon">🚀</div>
+        <h2>Starter</h2>
+        <p class="description">
+          Great for individuals and small side projects.
+        </p>
+
+        <div class="price-row">
+          <span class="currency">$</span>
+          <span class="price" data-monthly="12" data-yearly="115">12</span>
+          <span class="period">/month</span>
+        </div>
+        <p
+          class="billing-note"
+          data-monthly="Billed monthly"
+          data-yearly="Billed yearly"
+        >
+          Billed monthly
+        </p>
+
+        <ul class="features">
+          <li>5 projects</li>
+          <li>10 GB storage</li>
+          <li>All templates</li>
+          <li>Email support</li>
+          <li>Basic analytics</li>
+          <li class="no">Custom domain</li>
+          <li class="no">Priority support</li>
+        </ul>
+
+        <button class="card-btn">Start free trial</button>
+      </div>
+
+      <div class="card popular" data-category="premium">
+        <span class="badge">Most popular</span>
+        <div class="icon">⭐</div>
+        <h2>Pro</h2>
+        <p class="description">Ideal for freelancers and growing teams.</p>
+
+        <div class="price-row">
+          <span class="currency">$</span>
+          <span class="price" data-monthly="29" data-yearly="278">29</span>
+          <span class="period">/month</span>
+        </div>
+        <p
+          class="billing-note"
+          data-monthly="Billed monthly"
+          data-yearly="Billed yearly"
+        >
+          Billed monthly
+        </p>
+
+        <ul class="features">
+          <li>20 projects</li>
+          <li>50 GB storage</li>
+          <li>Advanced templates</li>
+          <li>Priority email support</li>
+          <li>Advanced analytics</li>
+          <li>Custom domain</li>
+          <li class="star">API access</li>
+        </ul>
+
+        <button class="card-btn">Start free trial</button>
+      </div>
+
+      <div class="card" data-category="premium">
+        <div class="icon">🏢</div>
+        <h2>Business</h2>
+        <p class="description">
+          For established businesses with higher demands.
+        </p>
+
+        <div class="price-row">
+          <span class="currency">$</span>
+          <span class="price" data-monthly="59" data-yearly="566">59</span>
+          <span class="period">/month</span>
+        </div>
+        <p
+          class="billing-note"
+          data-monthly="Billed monthly"
+          data-yearly="Billed yearly"
+        >
+          Billed monthly
+        </p>
+
+        <ul class="features">
+          <li>50 projects</li>
+          <li>200 GB storage</li>
+          <li>Custom templates</li>
+          <li>Phone and email support</li>
+          <li>Advanced analytics</li>
+          <li>Multiple domains</li>
+          <li class="star">White-label option</li>
+        </ul>
+
+        <button class="card-btn">Start free trial</button>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
