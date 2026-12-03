@@ -4,7 +4,7 @@ A simple pricing page built with **HTML, CSS and JS** as Task 2 of the Interndom
 
 ## Live Demo
 
-[View the website](https://your-project-link.vercel.app/)
+[View the website](https://interactpricing.vercel.app/)
 
 ## Screenshot
 
@@ -34,7 +34,7 @@ A simple pricing page built with **HTML, CSS and JS** as Task 2 of the Interndom
 ## Folder Structure
 
 ```
-Task_2 (pricing cards)/
+Task_2 (Interactive Pricing Card)/
 ├── index.html
 ├── style.css
 ├── script.js
